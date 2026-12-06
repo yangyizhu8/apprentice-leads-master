@@ -1,0 +1,13 @@
+# Local / runtime artifacts that must never be committed
+.agentlimb/
+trust-*.json
+client-*.json
+paired-clients.json
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Install-script scratch
+.install-tmp/
